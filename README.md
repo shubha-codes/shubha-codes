@@ -23,7 +23,7 @@ A web-based energy monitoring dashboard that simulates electrical readings and a
 
 **Tech Stack:** HTML | CSS | JavaScript | Chart.js
 
-🔗 [View Live Project](PASTE_YOUR_GITHUB_PAGES_LINK_HERE)  
+🔗 [View Live Project](https://shubha-codes.github.io/VoltSense/)
 💻 [View Source Code](https://github.com/shubha-codes/VoltSense)
 
 ---
